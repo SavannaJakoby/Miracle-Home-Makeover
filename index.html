@@ -1212,7 +1212,7 @@ minZoom: 8,
 maxZoom: 8
 });
 
-const baseRadius = 65000;
+const baseRadius = 50 * 1609.344; // 50 air miles in meters
 
 const glowCircle = new google.maps.Circle({
 strokeColor: "#e84d8a",
@@ -1258,7 +1258,7 @@ pulseStep += 0.04;
 const radiusOffset = (Math.sin(pulseStep) + 1) / 2;
 const opacityOffset = (Math.sin(pulseStep) + 1) / 2;
 
-glowCircle.setRadius(baseRadius + radiusOffset * 9000);
+glowCircle.setRadius(baseRadius - radiusOffset * 3000);
 glowCircle.setOptions({
 strokeOpacity: 0.2 + opacityOffset * 0.35,
 fillOpacity: 0.04 + opacityOffset * 0.10
