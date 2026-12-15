@@ -1,0 +1,99 @@
+name: Prepare optimized website photos
+on:
+  push:
+    branches: [photo-optimization-20261215]
+    paths:
+      - '.github/workflows/prepare-optimized-photos.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  optimize:
+    if: github.ref == 'refs/heads/photo-optimization-20261215'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install image encoder
+        run: python -m pip install Pillow==11.3.0
+      - name: Generate and verify WebP copies
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image, ImageOps
+          import re, json, hashlib
+          root = Path('.')
+          output = root / 'optimized-photos'
+          output.mkdir(exist_ok=True)
+          # Only local image sources in photo tags; not logos, favicon, metadata or video.
+          tags = re.compile(r'<img\b[^>]*>', re.I)
+          src = re.compile(r'(\bsrc\s*=\s*)(["\'])([^"\']+)\2', re.I)
+          eligible = re.compile(r'(?:IMG_[0-9]+|FullSizeRender|savanna|AD9C327C-D10E-4E55-A82B-AF91AE6A260D)\.(?:jpe?g|png)', re.I)
+          pages = sorted(root.glob('*.html'))
+          replacements = {}
+          hashes = {}
+          stats = []
+          for page in pages:
+              raw = page.read_bytes().decode('utf-8')
+              for tag in tags.finditer(raw):
+                  m = src.search(tag.group())
+                  if not m or not eligible.fullmatch(m.group(3)):
+                      continue
+                  name = m.group(3)
+                  if name in replacements:
+                      continue
+                  original = root / name
+                  assert original.is_file(), name
+                  hashes[name] = hashlib.sha256(original.read_bytes()).hexdigest()
+                  target = output / (original.stem + '.webp')
+                  with Image.open(original) as opened:
+                      img = ImageOps.exif_transpose(opened)
+                      dimensions = img.size
+                      profile = img.info.get('icc_profile')
+                      if img.mode not in ('RGB','RGBA'):
+                          img = img.convert('RGBA' if 'transparency' in img.info else 'RGB')
+                      # Preserve the complete image and original pixel dimensions.
+                      kwargs = {'format':'WEBP', 'quality':91, 'method':6}
+                      if profile:
+                          kwargs['icc_profile'] = profile
+                      img.save(target, **kwargs)
+                  with Image.open(target) as check:
+                      check.load()
+                      assert check.size == dimensions, name
+                      assert check.format == 'WEBP', name
+                  old = original.stat().st_size
+                  new = target.stat().st_size
+                  if new >= old * 0.90:
+                      target.unlink()
+                      replacements[name] = name
+                      continue
+                  replacements[name] = target.as_posix()
+                  stats.append({'original':name,'optimized':target.as_posix(),'width':dimensions[0],'height':dimensions[1],'before_bytes':old,'after_bytes':new})
+          changed = []
+          for page in pages:
+              raw = page.read_bytes().decode('utf-8')
+              def change_tag(match):
+                  return src.sub(lambda m: m.group(1)+m.group(2)+replacements.get(m.group(3),m.group(3))+m.group(2),match.group(),count=1)
+              updated = tags.sub(change_tag,raw)
+              if updated != raw:
+                  page.write_bytes(updated.encode('utf-8'))
+                  changed.append(page.name)
+          for name, sha in hashes.items():
+              assert hashlib.sha256((root/name).read_bytes()).hexdigest() == sha
+          assert stats, 'No smaller images generated'
+          for item in stats:
+              assert (root/item['optimized']).is_file()
+          report = {'photos':len(stats),'before_bytes':sum(x['before_bytes'] for x in stats),'after_bytes':sum(x['after_bytes'] for x in stats),'pages':changed,'files':stats}
+          (output/'optimization-report.json').write_text(json.dumps(report,indent=2)+'\n')
+          print(json.dumps({k:v for k,v in report.items() if k!='files'}))
+          PY
+      - name: Commit optimized files to review branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.html' optimized-photos/
+          git diff --cached --stat
+          git commit -m "Optimize website photo copies without modifying originals"
+          git push origin HEAD:photo-optimization-20261215
