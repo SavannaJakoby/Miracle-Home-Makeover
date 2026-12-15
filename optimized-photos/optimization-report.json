@@ -1,0 +1,731 @@
+{
+  "photos": 89,
+  "before_bytes": 146171482,
+  "after_bytes": 78510504,
+  "pages": [
+    "about.html",
+    "airbnb-cleaning.html",
+    "carpet-cleaning.html",
+    "deep-cleaning.html",
+    "move-cleaning.html",
+    "organization.html",
+    "post-construction.html",
+    "residential-commercial.html",
+    "results.html",
+    "standard-cleaning.html"
+  ],
+  "files": [
+    {
+      "original": "savanna.jpg",
+      "optimized": "optimized-photos/savanna.webp",
+      "width": 1242,
+      "height": 2208,
+      "before_bytes": 679574,
+      "after_bytes": 518740
+    },
+    {
+      "original": "IMG_5635.jpeg",
+      "optimized": "optimized-photos/IMG_5635.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 1892317,
+      "after_bytes": 911046
+    },
+    {
+      "original": "IMG_5637.jpeg",
+      "optimized": "optimized-photos/IMG_5637.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2241544,
+      "after_bytes": 1158610
+    },
+    {
+      "original": "IMG_5643.jpeg",
+      "optimized": "optimized-photos/IMG_5643.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2261983,
+      "after_bytes": 1171246
+    },
+    {
+      "original": "IMG_6788.jpeg",
+      "optimized": "optimized-photos/IMG_6788.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 1955885,
+      "after_bytes": 931332
+    },
+    {
+      "original": "IMG_6844.jpeg",
+      "optimized": "optimized-photos/IMG_6844.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 1452882,
+      "after_bytes": 516224
+    },
+    {
+      "original": "IMG_6793.jpeg",
+      "optimized": "optimized-photos/IMG_6793.webp",
+      "width": 4032,
+      "height": 3024,
+      "before_bytes": 2454928,
+      "after_bytes": 1430388
+    },
+    {
+      "original": "IMG_7081.jpeg",
+      "optimized": "optimized-photos/IMG_7081.webp",
+      "width": 1289,
+      "height": 947,
+      "before_bytes": 290591,
+      "after_bytes": 219246
+    },
+    {
+      "original": "IMG_6787.jpeg",
+      "optimized": "optimized-photos/IMG_6787.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2443447,
+      "after_bytes": 1395486
+    },
+    {
+      "original": "IMG_7079.jpeg",
+      "optimized": "optimized-photos/IMG_7079.webp",
+      "width": 1289,
+      "height": 1723,
+      "before_bytes": 447690,
+      "after_bytes": 305056
+    },
+    {
+      "original": "IMG_5660.jpeg",
+      "optimized": "optimized-photos/IMG_5660.webp",
+      "width": 1289,
+      "height": 1687,
+      "before_bytes": 263562,
+      "after_bytes": 140182
+    },
+    {
+      "original": "IMG_5659.jpeg",
+      "optimized": "optimized-photos/IMG_5659.webp",
+      "width": 1289,
+      "height": 1686,
+      "before_bytes": 271014,
+      "after_bytes": 141000
+    },
+    {
+      "original": "IMG_6209.jpeg",
+      "optimized": "optimized-photos/IMG_6209.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2671352,
+      "after_bytes": 1468188
+    },
+    {
+      "original": "AD9C327C-D10E-4E55-A82B-AF91AE6A260D.png",
+      "optimized": "optimized-photos/AD9C327C-D10E-4E55-A82B-AF91AE6A260D.webp",
+      "width": 1086,
+      "height": 1448,
+      "before_bytes": 2622167,
+      "after_bytes": 340692
+    },
+    {
+      "original": "IMG_6214.jpeg",
+      "optimized": "optimized-photos/IMG_6214.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2050654,
+      "after_bytes": 1040688
+    },
+    {
+      "original": "IMG_6220.jpeg",
+      "optimized": "optimized-photos/IMG_6220.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2423969,
+      "after_bytes": 1386330
+    },
+    {
+      "original": "IMG_6805.jpeg",
+      "optimized": "optimized-photos/IMG_6805.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 3391425,
+      "after_bytes": 2163784
+    },
+    {
+      "original": "IMG_6838.jpeg",
+      "optimized": "optimized-photos/IMG_6838.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 1963780,
+      "after_bytes": 972226
+    },
+    {
+      "original": "IMG_6808.jpeg",
+      "optimized": "optimized-photos/IMG_6808.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2277475,
+      "after_bytes": 1128590
+    },
+    {
+      "original": "IMG_6837.jpeg",
+      "optimized": "optimized-photos/IMG_6837.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 1954151,
+      "after_bytes": 905886
+    },
+    {
+      "original": "IMG_6851.jpeg",
+      "optimized": "optimized-photos/IMG_6851.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2318923,
+      "after_bytes": 1251510
+    },
+    {
+      "original": "IMG_6865.jpeg",
+      "optimized": "optimized-photos/IMG_6865.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 1804664,
+      "after_bytes": 816076
+    },
+    {
+      "original": "IMG_6754.jpeg",
+      "optimized": "optimized-photos/IMG_6754.webp",
+      "width": 4032,
+      "height": 3024,
+      "before_bytes": 3172017,
+      "after_bytes": 1931422
+    },
+    {
+      "original": "IMG_6744.jpeg",
+      "optimized": "optimized-photos/IMG_6744.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2607819,
+      "after_bytes": 1537754
+    },
+    {
+      "original": "IMG_5382.jpeg",
+      "optimized": "optimized-photos/IMG_5382.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 1625929,
+      "after_bytes": 824922
+    },
+    {
+      "original": "IMG_5372.jpeg",
+      "optimized": "optimized-photos/IMG_5372.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 1815133,
+      "after_bytes": 1008086
+    },
+    {
+      "original": "IMG_6211.jpeg",
+      "optimized": "optimized-photos/IMG_6211.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2358420,
+      "after_bytes": 1211768
+    },
+    {
+      "original": "IMG_6223.jpeg",
+      "optimized": "optimized-photos/IMG_6223.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2388321,
+      "after_bytes": 1311402
+    },
+    {
+      "original": "IMG_7416.jpeg",
+      "optimized": "optimized-photos/IMG_7416.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2855378,
+      "after_bytes": 1680596
+    },
+    {
+      "original": "IMG_7910.jpeg",
+      "optimized": "optimized-photos/IMG_7910.webp",
+      "width": 1289,
+      "height": 952,
+      "before_bytes": 345571,
+      "after_bytes": 177486
+    },
+    {
+      "original": "IMG_7415.jpeg",
+      "optimized": "optimized-photos/IMG_7415.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2685076,
+      "after_bytes": 1465538
+    },
+    {
+      "original": "IMG_7746.jpeg",
+      "optimized": "optimized-photos/IMG_7746.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2840569,
+      "after_bytes": 1670906
+    },
+    {
+      "original": "IMG_7727.jpeg",
+      "optimized": "optimized-photos/IMG_7727.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2644498,
+      "after_bytes": 1486296
+    },
+    {
+      "original": "IMG_7908.jpeg",
+      "optimized": "optimized-photos/IMG_7908.webp",
+      "width": 1289,
+      "height": 1707,
+      "before_bytes": 577254,
+      "after_bytes": 273822
+    },
+    {
+      "original": "IMG_7735.jpeg",
+      "optimized": "optimized-photos/IMG_7735.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2854182,
+      "after_bytes": 1698864
+    },
+    {
+      "original": "IMG_7766.jpeg",
+      "optimized": "optimized-photos/IMG_7766.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2470036,
+      "after_bytes": 1347028
+    },
+    {
+      "original": "IMG_7728.jpeg",
+      "optimized": "optimized-photos/IMG_7728.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2235835,
+      "after_bytes": 1128238
+    },
+    {
+      "original": "IMG_7742.jpeg",
+      "optimized": "optimized-photos/IMG_7742.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2040910,
+      "after_bytes": 976232
+    },
+    {
+      "original": "IMG_7734.jpeg",
+      "optimized": "optimized-photos/IMG_7734.webp",
+      "width": 4032,
+      "height": 3024,
+      "before_bytes": 2689199,
+      "after_bytes": 1487920
+    },
+    {
+      "original": "IMG_7769.jpeg",
+      "optimized": "optimized-photos/IMG_7769.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2322202,
+      "after_bytes": 1234582
+    },
+    {
+      "original": "IMG_7731.jpeg",
+      "optimized": "optimized-photos/IMG_7731.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 1969145,
+      "after_bytes": 923970
+    },
+    {
+      "original": "IMG_7798.jpeg",
+      "optimized": "optimized-photos/IMG_7798.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2068815,
+      "after_bytes": 965490
+    },
+    {
+      "original": "IMG_5824.jpeg",
+      "optimized": "optimized-photos/IMG_5824.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2402886,
+      "after_bytes": 1202804
+    },
+    {
+      "original": "IMG_6176.jpeg",
+      "optimized": "optimized-photos/IMG_6176.webp",
+      "width": 4032,
+      "height": 3024,
+      "before_bytes": 2400050,
+      "after_bytes": 1276846
+    },
+    {
+      "original": "IMG_5610.jpeg",
+      "optimized": "optimized-photos/IMG_5610.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 1637483,
+      "after_bytes": 654712
+    },
+    {
+      "original": "IMG_5604.jpeg",
+      "optimized": "optimized-photos/IMG_5604.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 1861543,
+      "after_bytes": 831748
+    },
+    {
+      "original": "IMG_6703.jpeg",
+      "optimized": "optimized-photos/IMG_6703.webp",
+      "width": 4032,
+      "height": 3024,
+      "before_bytes": 2432386,
+      "after_bytes": 1290734
+    },
+    {
+      "original": "FullSizeRender.jpeg",
+      "optimized": "optimized-photos/FullSizeRender.webp",
+      "width": 4032,
+      "height": 2713,
+      "before_bytes": 1746901,
+      "after_bytes": 837870
+    },
+    {
+      "original": "IMG_6768.jpeg",
+      "optimized": "optimized-photos/IMG_6768.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2725245,
+      "after_bytes": 1596670
+    },
+    {
+      "original": "IMG_6834.jpeg",
+      "optimized": "optimized-photos/IMG_6834.webp",
+      "width": 4032,
+      "height": 3024,
+      "before_bytes": 2424221,
+      "after_bytes": 1323754
+    },
+    {
+      "original": "IMG_6772.jpeg",
+      "optimized": "optimized-photos/IMG_6772.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2155083,
+      "after_bytes": 1073936
+    },
+    {
+      "original": "IMG_6831.jpeg",
+      "optimized": "optimized-photos/IMG_6831.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2974213,
+      "after_bytes": 1830926
+    },
+    {
+      "original": "IMG_6783.jpeg",
+      "optimized": "optimized-photos/IMG_6783.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2618593,
+      "after_bytes": 1468852
+    },
+    {
+      "original": "IMG_6822.jpeg",
+      "optimized": "optimized-photos/IMG_6822.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2343769,
+      "after_bytes": 1235244
+    },
+    {
+      "original": "IMG_6803.jpeg",
+      "optimized": "optimized-photos/IMG_6803.webp",
+      "width": 4032,
+      "height": 3024,
+      "before_bytes": 2300155,
+      "after_bytes": 1194348
+    },
+    {
+      "original": "IMG_6836.jpeg",
+      "optimized": "optimized-photos/IMG_6836.webp",
+      "width": 4032,
+      "height": 3024,
+      "before_bytes": 2397012,
+      "after_bytes": 1315410
+    },
+    {
+      "original": "IMG_5530.jpeg",
+      "optimized": "optimized-photos/IMG_5530.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2712514,
+      "after_bytes": 1576780
+    },
+    {
+      "original": "IMG_5648.jpeg",
+      "optimized": "optimized-photos/IMG_5648.webp",
+      "width": 1289,
+      "height": 1910,
+      "before_bytes": 378155,
+      "after_bytes": 214292
+    },
+    {
+      "original": "IMG_6781.jpeg",
+      "optimized": "optimized-photos/IMG_6781.webp",
+      "width": 4032,
+      "height": 3024,
+      "before_bytes": 2098127,
+      "after_bytes": 1121162
+    },
+    {
+      "original": "IMG_6814.jpeg",
+      "optimized": "optimized-photos/IMG_6814.webp",
+      "width": 4032,
+      "height": 3024,
+      "before_bytes": 1855416,
+      "after_bytes": 894194
+    },
+    {
+      "original": "IMG_6962.jpeg",
+      "optimized": "optimized-photos/IMG_6962.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2241109,
+      "after_bytes": 1194572
+    },
+    {
+      "original": "IMG_6963.jpeg",
+      "optimized": "optimized-photos/IMG_6963.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2307888,
+      "after_bytes": 1244370
+    },
+    {
+      "original": "IMG_7085.jpeg",
+      "optimized": "optimized-photos/IMG_7085.webp",
+      "width": 1289,
+      "height": 1699,
+      "before_bytes": 441459,
+      "after_bytes": 282472
+    },
+    {
+      "original": "IMG_7083.jpeg",
+      "optimized": "optimized-photos/IMG_7083.webp",
+      "width": 1289,
+      "height": 1610,
+      "before_bytes": 288584,
+      "after_bytes": 149474
+    },
+    {
+      "original": "IMG_7087.jpeg",
+      "optimized": "optimized-photos/IMG_7087.webp",
+      "width": 1289,
+      "height": 1705,
+      "before_bytes": 489984,
+      "after_bytes": 336090
+    },
+    {
+      "original": "IMG_7086.jpeg",
+      "optimized": "optimized-photos/IMG_7086.webp",
+      "width": 1289,
+      "height": 1699,
+      "before_bytes": 458043,
+      "after_bytes": 296202
+    },
+    {
+      "original": "IMG_7088.jpeg",
+      "optimized": "optimized-photos/IMG_7088.webp",
+      "width": 1289,
+      "height": 1716,
+      "before_bytes": 408238,
+      "after_bytes": 240242
+    },
+    {
+      "original": "IMG_7089.jpeg",
+      "optimized": "optimized-photos/IMG_7089.webp",
+      "width": 1289,
+      "height": 1696,
+      "before_bytes": 454944,
+      "after_bytes": 292486
+    },
+    {
+      "original": "IMG_7491.jpeg",
+      "optimized": "optimized-photos/IMG_7491.webp",
+      "width": 1290,
+      "height": 1717,
+      "before_bytes": 528639,
+      "after_bytes": 375380
+    },
+    {
+      "original": "IMG_7493.jpeg",
+      "optimized": "optimized-photos/IMG_7493.webp",
+      "width": 1290,
+      "height": 1715,
+      "before_bytes": 376841,
+      "after_bytes": 224916
+    },
+    {
+      "original": "IMG_7487.jpeg",
+      "optimized": "optimized-photos/IMG_7487.webp",
+      "width": 1290,
+      "height": 1696,
+      "before_bytes": 351864,
+      "after_bytes": 210034
+    },
+    {
+      "original": "IMG_7485.jpeg",
+      "optimized": "optimized-photos/IMG_7485.webp",
+      "width": 1290,
+      "height": 1718,
+      "before_bytes": 547436,
+      "after_bytes": 391972
+    },
+    {
+      "original": "IMG_7481.jpeg",
+      "optimized": "optimized-photos/IMG_7481.webp",
+      "width": 1290,
+      "height": 1703,
+      "before_bytes": 444134,
+      "after_bytes": 299632
+    },
+    {
+      "original": "IMG_7479.jpeg",
+      "optimized": "optimized-photos/IMG_7479.webp",
+      "width": 1290,
+      "height": 1713,
+      "before_bytes": 474319,
+      "after_bytes": 332280
+    },
+    {
+      "original": "IMG_7480.jpeg",
+      "optimized": "optimized-photos/IMG_7480.webp",
+      "width": 1290,
+      "height": 1703,
+      "before_bytes": 471309,
+      "after_bytes": 332310
+    },
+    {
+      "original": "IMG_7478.jpeg",
+      "optimized": "optimized-photos/IMG_7478.webp",
+      "width": 1290,
+      "height": 1711,
+      "before_bytes": 375456,
+      "after_bytes": 220940
+    },
+    {
+      "original": "IMG_7477.jpeg",
+      "optimized": "optimized-photos/IMG_7477.webp",
+      "width": 1290,
+      "height": 1704,
+      "before_bytes": 388196,
+      "after_bytes": 231972
+    },
+    {
+      "original": "IMG_7476.jpeg",
+      "optimized": "optimized-photos/IMG_7476.webp",
+      "width": 1290,
+      "height": 1703,
+      "before_bytes": 359123,
+      "after_bytes": 195294
+    },
+    {
+      "original": "IMG_7484.jpeg",
+      "optimized": "optimized-photos/IMG_7484.webp",
+      "width": 1290,
+      "height": 959,
+      "before_bytes": 283508,
+      "after_bytes": 190308
+    },
+    {
+      "original": "IMG_7486.jpeg",
+      "optimized": "optimized-photos/IMG_7486.webp",
+      "width": 1290,
+      "height": 955,
+      "before_bytes": 192799,
+      "after_bytes": 107684
+    },
+    {
+      "original": "IMG_7488.jpeg",
+      "optimized": "optimized-photos/IMG_7488.webp",
+      "width": 1290,
+      "height": 1697,
+      "before_bytes": 312649,
+      "after_bytes": 163614
+    },
+    {
+      "original": "IMG_7489.jpeg",
+      "optimized": "optimized-photos/IMG_7489.webp",
+      "width": 1290,
+      "height": 1708,
+      "before_bytes": 458515,
+      "after_bytes": 303378
+    },
+    {
+      "original": "IMG_7482.jpeg",
+      "optimized": "optimized-photos/IMG_7482.webp",
+      "width": 1290,
+      "height": 1713,
+      "before_bytes": 412842,
+      "after_bytes": 252220
+    },
+    {
+      "original": "IMG_7483.jpeg",
+      "optimized": "optimized-photos/IMG_7483.webp",
+      "width": 1290,
+      "height": 1696,
+      "before_bytes": 566556,
+      "after_bytes": 411460
+    },
+    {
+      "original": "IMG_7490.jpeg",
+      "optimized": "optimized-photos/IMG_7490.webp",
+      "width": 1290,
+      "height": 1711,
+      "before_bytes": 418544,
+      "after_bytes": 254970
+    },
+    {
+      "original": "IMG_7492.jpeg",
+      "optimized": "optimized-photos/IMG_7492.webp",
+      "width": 1290,
+      "height": 1707,
+      "before_bytes": 437413,
+      "after_bytes": 270572
+    },
+    {
+      "original": "IMG_6402.jpeg",
+      "optimized": "optimized-photos/IMG_6402.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2872548,
+      "after_bytes": 1699504
+    },
+    {
+      "original": "IMG_6280.jpeg",
+      "optimized": "optimized-photos/IMG_6280.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2626788,
+      "after_bytes": 1437924
+    },
+    {
+      "original": "IMG_5916.jpeg",
+      "optimized": "optimized-photos/IMG_5916.webp",
+      "width": 3024,
+      "height": 4032,
+      "before_bytes": 2017716,
+      "after_bytes": 973102
+    }
+  ]
+}
